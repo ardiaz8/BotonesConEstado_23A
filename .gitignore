@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+*.log
+
+.idea/
+*.iml
+nbproject/
+build.xml
+
+out/
+build/
+dist/
+*.class
+*.jar
+
+botones.conf
